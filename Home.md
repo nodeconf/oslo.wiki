@@ -4,7 +4,7 @@
 
 ## Sponsorship
 
-* [Sponsorship info](Sponsors)
+* [Sponsorship info](sponsorship)
 
 ### Ticket sales
 
